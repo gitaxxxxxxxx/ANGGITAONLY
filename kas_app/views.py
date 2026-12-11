@@ -112,9 +112,9 @@ def get_profil():
     profil = ProfilOrganisasi.objects.first()
     if not profil:
         profil = ProfilOrganisasi.objects.create(
-            nama_organisasi='BEM Fakultas Ilmu Komputer',
-            nama_institusi='Universitas Indonesia',
-            singkatan='BEM FASILKOM',
+            nama_organisasi='UKM Institut Bisnis dan Teknologi Indonesia',
+            nama_institusi='Institut Bisnis dan Teknologi Indonesia (INSTIKI)',
+            singkatan='UKM INSTIKI',
             periode_kepengurusan='2026/2027',
             nama_ketua='Muhammad Fikri Pratama',
             nim_ketua='2308101001',

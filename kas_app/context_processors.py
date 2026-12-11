@@ -4,9 +4,9 @@ def profil_organisasi_processor(request):
     profil = ProfilOrganisasi.objects.first()
     if not profil:
         profil = ProfilOrganisasi.objects.create(
-            nama_organisasi='BEM Fakultas Ilmu Komputer',
-            nama_institusi='Universitas Indonesia',
-            singkatan='BEM FASILKOM',
+            nama_organisasi='UKM Institut Bisnis dan Teknologi Indonesia',
+            nama_institusi='Institut Bisnis dan Teknologi Indonesia (INSTIKI)',
+            singkatan='UKM INSTIKI',
             periode_kepengurusan='2026/2027',
             nama_ketua='Muhammad Fikri Pratama',
             nim_ketua='2308101001',
@@ -38,8 +38,8 @@ def profil_organisasi_processor(request):
 
     return {
         'profil_organisasi': profil,
-        'app_title': 'SIMKAS ORMAWA',
-        'app_subtitle': 'Sistem Informasi Manajemen Kas Organisasi Kemahasiswaan Berbasis Web dengan Fitur Rekapitulasi Otomatis',
+        'app_title': 'SIMKAS INSTIKI',
+        'app_subtitle': 'Sistem Informasi Manajemen Kas UKM INSTIKI Berbasis Web dengan Fitur Rekapitulasi Otomatis',
         'is_bendahara': is_bendahara,
         'is_anggota': is_anggota,
         'user_anggota': user_anggota,

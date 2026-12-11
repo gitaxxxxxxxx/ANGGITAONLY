@@ -11,8 +11,7 @@
     <!-- Primary Metric Cards Grid -->
     <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4">
         <!-- Saldo Kas Total -->
-        <div class="bg-gradient-to-br from-emerald-600 to-teal-700 text-white rounded-2xl p-5 shadow-lg shadow-emerald-600/20 relative overflow-hidden flex flex-col justify-between">
-            <div class="absolute -right-4 -bottom-4 w-24 h-24 bg-white/10 rounded-full blur-xl pointer-events-none"></div>
+        <div class="bg-emerald-700 text-white rounded-2xl p-5 shadow-sm flex flex-col justify-between">
             <div class="flex items-center justify-between">
                 <span class="text-xs font-semibold text-emerald-100 uppercase tracking-wider">Total Saldo Kas</span>
                 <span class="p-2 bg-white/15 rounded-xl backdrop-blur-sm">
@@ -87,25 +86,25 @@
         </div>
     </div>
 
-    <!-- Quick Shortcuts Banner -->
-    <div class="bg-emerald-50 border border-emerald-100 rounded-2xl p-4 flex flex-wrap items-center justify-between gap-3">
+    <!-- Quick Shortcuts Bar -->
+    <div class="bg-white border border-slate-200/80 rounded-2xl p-4 flex flex-wrap items-center justify-between gap-3">
         <div class="flex items-center space-x-3">
-            <div class="w-10 h-10 rounded-xl bg-emerald-600 text-white flex items-center justify-center shrink-0">
-                <i data-lucide="sparkles" class="w-5 h-5"></i>
+            <div class="w-9 h-9 rounded-xl bg-emerald-50 text-emerald-700 flex items-center justify-center shrink-0">
+                <i data-lucide="file-spreadsheet" class="w-4 h-4"></i>
             </div>
             <div>
-                <h4 class="text-sm font-bold text-emerald-900">Fitur Rekapitulasi Otomatis Siap Digunakan</h4>
-                <p class="text-xs text-emerald-700">Laporan arus kas, grafik pergerakan kas bulanan, dan evaluasi kepatuhan anggota diperbarui otomatis secara real-time.</p>
+                <h4 class="text-sm font-bold text-slate-800">Rekapitulasi & Laporan Kas</h4>
+                <p class="text-xs text-slate-500">Ringkasan arus kas bulanan, matriks iuran anggota, dan cetak LPJ.</p>
             </div>
         </div>
-        <div class="flex items-center space-x-2">
-            <a href="{% url 'rekapitulasi' %}" class="px-3.5 py-2 bg-emerald-700 hover:bg-emerald-800 text-white text-xs font-semibold rounded-xl transition-colors shadow-sm">
+        <div class="flex flex-wrap items-center gap-2">
+            <a href="{% url 'rekapitulasi' %}" class="px-3.5 py-2 bg-emerald-600 hover:bg-emerald-700 text-white text-xs font-semibold rounded-xl transition-colors">
                 Buka Rekapitulasi
             </a>
-            <a href="{% url 'iuran_matrix' %}" class="px-3.5 py-2 bg-white hover:bg-emerald-100/60 text-emerald-800 text-xs font-semibold rounded-xl border border-emerald-200 transition-colors">
+            <a href="{% url 'iuran_matrix' %}" class="px-3.5 py-2 bg-slate-50 hover:bg-slate-100 text-slate-700 text-xs font-semibold rounded-xl border border-slate-200 transition-colors">
                 Matriks Kas Anggota
             </a>
-            <a href="{% url 'cetak_lpj' %}" target="_blank" class="px-3.5 py-2 bg-white hover:bg-emerald-100/60 text-emerald-800 text-xs font-semibold rounded-xl border border-emerald-200 transition-colors">
+            <a href="{% url 'cetak_lpj' %}" target="_blank" class="px-3.5 py-2 bg-slate-50 hover:bg-slate-100 text-slate-700 text-xs font-semibold rounded-xl border border-slate-200 transition-colors">
                 Cetak LPJ Kas
             </a>
         </div>

@@ -158,7 +158,7 @@
                         <i data-lucide="shield-check" class="w-4 h-4 mr-3 {% if 'verifikasi' in request.resolver_match.url_name %}text-emerald-600{% else %}text-slate-400{% endif %}"></i>
                         <span>Verifikasi Kas</span>
                         {% if pending_pengajuan_count > 0 %}
-                        <span class="ml-auto text-[10px] bg-rose-500 text-white font-extrabold px-1.5 py-0.5 rounded-full animate-pulse">{{ pending_pengajuan_count }}</span>
+                        <span class="ml-auto text-[10px] bg-rose-600 text-white font-bold px-1.5 py-0.5 rounded-full">{{ pending_pengajuan_count }}</span>
                         {% endif %}
                     </a>
 
@@ -167,10 +167,6 @@
                     <a href="{% url 'rekapitulasi' %}" class="flex items-center px-3 py-2.5 rounded-xl font-medium text-sm transition-colors {% if request.resolver_match.url_name == 'rekapitulasi' %}bg-emerald-50 text-emerald-700 font-semibold{% else %}text-slate-600 hover:bg-slate-100 hover:text-slate-900{% endif %}">
                         <i data-lucide="calculator" class="w-4 h-4 mr-3 {% if request.resolver_match.url_name == 'rekapitulasi' %}text-emerald-600{% else %}text-slate-400{% endif %}"></i>
                         <span>Rekapitulasi Otomatis</span>
-                        <span class="ml-auto flex h-2 w-2 relative">
-                            <span class="animate-ping absolute inline-flex h-full w-full rounded-full bg-emerald-400 opacity-75"></span>
-                            <span class="relative inline-flex rounded-full h-2 w-2 bg-emerald-500"></span>
-                        </span>
                     </a>
 
                     <a href="{% url 'cetak_lpj' %}" target="_blank" class="flex items-center px-3 py-2.5 rounded-xl font-medium text-sm transition-colors text-slate-600 hover:bg-slate-100 hover:text-slate-900">
